@@ -1,1 +1,1 @@
-#Welcome to the BugFire wiki!
+# Welcome to the BUG FIRE! wiki!
